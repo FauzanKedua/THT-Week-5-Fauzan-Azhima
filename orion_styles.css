@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #111;
+    margin: 0;
+}
+
+#mission-control {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.asset-card {
+    background: #222;
+    color: #eee;
+    padding: 15px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #555;
+    position: relative;
+    border-radius: 8px;
+}
+
+.asset-card .asset-status {
+    margin-top: auto;
+    font-weight: 600;
+}
+
+.asset-card::after {
+    content: "Buka Arsip Proyek";
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: 0.4s;
+    border-radius: 8px;
+}
+
+.asset-card:hover::after {
+    opacity: 1;
+}
+
+#priority-alpha {
+    border: 2px solid #00FFFF;
+}
+
+.asset-card:hover {
+    border: 2px solid #FF00FF;
+}
+
+#priority-alpha:hover {
+    border: 2px solid #FF00FF;
+}
